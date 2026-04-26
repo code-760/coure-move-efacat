@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: white;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  cursor: none;
+  overflow: hidden;
+  
+}
+.courser {
+  width: 20px;
+  height: 20px;
+  background-color: white;
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+
+  mix-blend-mode: difference;
+
+  /* Isse movement smooth hogi */
+  transition: transform 0.1s ease-out;
+
+  /* Initial scale 1 rakhein */
+  transform: translate(-50%, -50%) scale(1);
+}
+.name {
+  transition: all ease 0.1s;
+}
+.name h2 {
+  font-size: 200px;
+}
